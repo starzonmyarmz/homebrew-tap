@@ -1,6 +1,6 @@
 cask "roxel" do
-  version "1.5.0"
-  sha256 "6d53ffbaec2334b3e96f9c88e72547d6d069d01fbd17560c834990da814fe532"
+  version "1.6.0"
+  sha256 "a3b6aa255648c51ba5bb02ca2f2e92fff5576ecd184a8be0d0bf86011ae8474d"
 
   url "https://github.com/starzonmyarmz/roxel/releases/download/v#{version}/Roxel-macos.zip"
   name "Roxel"
