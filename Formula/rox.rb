@@ -4,14 +4,14 @@ class Rox < Formula
   license "MIT"
 
   on_macos do
-    url "https://github.com/starzonmyarmz/roxel/releases/download/v1.5.0/rox-macos.zip"
-    sha256 "0f02eed662bb5cf3a5ef931bb40cca1b76dc7094a0e62543d2438df30af2d53c"
+    url "https://github.com/starzonmyarmz/roxel/releases/download/v1.6.0/rox-macos.zip"
+    sha256 "d6cea17a88b4039ed3d236328dd0bf9d4f87e4b97e9d500718a0a2103692034a"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/starzonmyarmz/roxel/releases/download/v1.5.0/rox-linux.tar.gz"
-      sha256 "236640e69993166ffa12efa33f50fa6ef29deab185d8dd8b66d46fc027b30d54"
+      url "https://github.com/starzonmyarmz/roxel/releases/download/v1.6.0/rox-linux.tar.gz"
+      sha256 "748895857dbf009559e7d22c86de27fc553b7045187c60764642e40388264ac9"
     end
   end
 
