@@ -15,6 +15,12 @@ brew install starzonmyarmz/tap/rox            # the rox command-line tool
 brew install --cask starzonmyarmz/tap/hogs
 ```
 
+## Tendril
+
+```sh
+brew install --cask starzonmyarmz/tap/tendril
+```
+
 ## How the tap updates
 
 The formulas and casks listed in [`projects`](projects) are generated. Edit
