@@ -1,6 +1,6 @@
 cask "tendril" do
-  version "1.6.0"
-  sha256 "8f82725614c95ff1e5f4b0fcef63ba8a4e0c1ea4ded8afc1dc9b483a6919dd18"
+  version "1.7.0"
+  sha256 "635216adf650419bc03908be77ecceb3098ba3f032f625864ae8b003f372a41a"
 
   url "https://github.com/starzonmyarmz/tendril/releases/download/v#{version}/Tendril_#{version}_universal.dmg"
   name "Tendril"
