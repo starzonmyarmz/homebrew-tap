@@ -21,10 +21,39 @@ brew install --cask starzonmyarmz/tap/hogs
 brew install --cask starzonmyarmz/tap/tendril
 ```
 
+## Audio plugins
+
+VST3 and CLAP plugins, installed into `~/Library/Audio/Plug-Ins` with the
+quarantine flag cleared, so your DAW loads them:
+
+```sh
+brew install --cask starzonmyarmz/tap/altitude    # stacked octaves
+brew install --cask starzonmyarmz/tap/ghosted     # double-tracking ghosts
+brew install --cask starzonmyarmz/tap/hahaha      # stutter and beat repeat
+brew install --cask starzonmyarmz/tap/halfwit     # octave-divider bass layer
+brew install --cask starzonmyarmz/tap/patina      # polysynth
+brew install --cask starzonmyarmz/tap/shrieker    # guitar feedback
+brew install --cask starzonmyarmz/tap/sputnik     # synth fuzz
+```
+
+To install them all, trust the tap, then install `audio-plugins`.
+Homebrew trusts only the cask a command names, and `audio-plugins`
+installs the others as dependencies:
+
+```sh
+brew trust --tap starzonmyarmz/tap
+brew install --cask starzonmyarmz/tap/audio-plugins
+```
+
+`audio-plugins` installs nothing itself. Uninstalling it leaves the
+plugins, so uninstall them by name.
+
 ## How the tap updates
 
 The formulas and casks listed in [`projects`](projects) are generated. Edit
-their templates in each project, not here.
+their templates in each project, not here. `Casks/audio-plugins.rb` is
+written here by hand: add a plugin to its `depends_on` after the plugin's
+first release, once the plugin's own cask exists.
 
 The [Update](.github/workflows/update.yml) workflow runs `scripts/update` every
 hour, and whenever you start it with
