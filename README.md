@@ -21,6 +21,15 @@ brew install --cask starzonmyarmz/tap/hogs
 brew install --cask starzonmyarmz/tap/tendril
 ```
 
+## Patina
+
+The polysynth as a standalone Mac app, no DAW needed. The plugin is under
+[Audio plugins](#audio-plugins).
+
+```sh
+brew install --cask starzonmyarmz/tap/patina-app
+```
+
 ## Audio plugins
 
 VST3 and CLAP plugins, installed into `~/Library/Audio/Plug-Ins` with the
