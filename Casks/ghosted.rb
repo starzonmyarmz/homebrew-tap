@@ -1,6 +1,6 @@
 cask "ghosted" do
-  version "0.2.0"
-  sha256 "b7acf25fe2433815faa61c0aa5dca46f9a9ccfe95d42f50f16199cb70b12c004"
+  version "0.3.0"
+  sha256 "bc84ba42047405f1f41aa71553f2898b94d2a95f4c02146f2b024e194a6f2f5a"
 
   url "https://github.com/starzonmyarmz/ghosted/releases/download/v#{version}/ghosted-#{version}.zip"
   name "Ghosted"
