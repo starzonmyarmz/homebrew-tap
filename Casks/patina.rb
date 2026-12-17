@@ -1,6 +1,6 @@
 cask "patina" do
-  version "2.0.0"
-  sha256 "35985e0b3fa9a2123c86d5453a4773b7416c3afc0de2f9d143a477482a90fab6"
+  version "2.1.0"
+  sha256 "0da9504a129810a4dbdc6cf5d04e65119850e9abc73ed7692e1b48d086aa5966"
 
   url "https://github.com/starzonmyarmz/patina/releases/download/v#{version}/patina-#{version}.zip"
   name "Patina"
