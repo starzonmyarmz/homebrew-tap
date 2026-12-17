@@ -1,6 +1,6 @@
 cask "hahaha" do
-  version "0.2.0"
-  sha256 "f2d9ad7237b986fc5a9ac4d6f0e6fa71538bd3034430930dd96a5cb026467ce8"
+  version "0.3.0"
+  sha256 "fa7ec9036d71f2ec13ab430b1f628aed787817d0ea46731a44d8cc17ccfdd0b7"
 
   url "https://github.com/starzonmyarmz/hahaha/releases/download/v#{version}/hahaha-#{version}.zip"
   name "Ha Ha Ha"
