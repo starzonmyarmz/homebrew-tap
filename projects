@@ -9,5 +9,6 @@ ghosted  packaging/ghosted.rb          Casks/ghosted.rb
 hahaha   packaging/hahaha.rb           Casks/hahaha.rb
 halfwit  packaging/halfwit.rb          Casks/halfwit.rb
 patina   packaging/patina.rb           Casks/patina.rb
+patina   packaging/patina-app.rb       Casks/patina-app.rb
 shrieker packaging/shrieker.rb         Casks/shrieker.rb
 sputnik  packaging/sputnik.rb          Casks/sputnik.rb
