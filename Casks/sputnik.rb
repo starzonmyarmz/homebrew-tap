@@ -1,6 +1,6 @@
 cask "sputnik" do
-  version "0.2.0"
-  sha256 "9eaa57f55dd6ac6c7f166263f155c4c312dea4605cd694a9b50024ad514d2ac1"
+  version "0.3.0"
+  sha256 "d53ca740dd33bf0597fd4b7ead8437549fada84bf8fdf6da910948b2541c9ab2"
 
   url "https://github.com/starzonmyarmz/sputnik/releases/download/v#{version}/sputnik-#{version}.zip"
   name "Sputnik"
