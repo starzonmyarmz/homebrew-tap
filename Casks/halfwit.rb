@@ -1,6 +1,6 @@
 cask "halfwit" do
-  version "0.4.0"
-  sha256 "06c1d6106eccdaf96575c0b95b3001144fd551139cbaa37751121e8b448aecfa"
+  version "0.5.0"
+  sha256 "3c55455bfd6cb1611ca5d5575bf9ac430f698239870d8cc841765412721dd3d9"
 
   url "https://github.com/starzonmyarmz/halfwit/releases/download/v#{version}/halfwit-#{version}.zip"
   name "Halfwit"
