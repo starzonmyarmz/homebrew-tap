@@ -1,6 +1,6 @@
 cask "altitude" do
-  version "0.3.0"
-  sha256 "1fc9a3b5e6de2cd979bfde241c9651c580d76afb0575830436465c4d44d744cd"
+  version "0.4.0"
+  sha256 "f9097844e1311ff7d073d46356284d77a6463c2118c523e45d3bbdf300686222"
 
   url "https://github.com/starzonmyarmz/altitude/releases/download/v#{version}/altitude-#{version}.zip"
   name "Altitude"
