@@ -1,6 +1,6 @@
 cask "shrieker" do
-  version "0.2.0"
-  sha256 "e476ce0f5dfdbf45450908def2648ca65d7f73b90a383ee1121136a5718eabb4"
+  version "0.3.0"
+  sha256 "b1f1871339be523c03f9bee550d92c050dd9b279200cabdce1c6ffbc406921b1"
 
   url "https://github.com/starzonmyarmz/shrieker/releases/download/v#{version}/shrieker-#{version}.zip"
   name "Shrieker"
