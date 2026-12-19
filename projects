@@ -12,3 +12,4 @@ patina   packaging/patina.rb           Casks/patina.rb
 patina   packaging/patina-app.rb       Casks/patina-app.rb
 shrieker packaging/shrieker.rb         Casks/shrieker.rb
 sputnik  packaging/sputnik.rb          Casks/sputnik.rb
+hatchet  packaging/hatchet.rb          Casks/hatchet.rb
