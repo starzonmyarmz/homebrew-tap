@@ -40,6 +40,7 @@ brew install --cask starzonmyarmz/tap/altitude    # stacked octaves
 brew install --cask starzonmyarmz/tap/ghosted     # double-tracking ghosts
 brew install --cask starzonmyarmz/tap/hahaha      # stutter and beat repeat
 brew install --cask starzonmyarmz/tap/halfwit     # octave-divider bass layer
+brew install --cask starzonmyarmz/tap/hatchet     # hardcore fuzz
 brew install --cask starzonmyarmz/tap/patina      # polysynth
 brew install --cask starzonmyarmz/tap/shrieker    # guitar feedback
 brew install --cask starzonmyarmz/tap/sputnik     # synth fuzz

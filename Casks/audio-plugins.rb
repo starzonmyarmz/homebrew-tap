@@ -12,6 +12,7 @@ cask "audio-plugins" do
     "starzonmyarmz/tap/ghosted",
     "starzonmyarmz/tap/hahaha",
     "starzonmyarmz/tap/halfwit",
+    "starzonmyarmz/tap/hatchet",
     "starzonmyarmz/tap/patina",
     "starzonmyarmz/tap/shrieker",
     "starzonmyarmz/tap/sputnik",
