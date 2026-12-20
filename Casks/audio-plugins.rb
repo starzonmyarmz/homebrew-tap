@@ -16,6 +16,7 @@ cask "audio-plugins" do
     "starzonmyarmz/tap/patina",
     "starzonmyarmz/tap/shrieker",
     "starzonmyarmz/tap/sputnik",
+    "starzonmyarmz/tap/ventricle",
   ]
 
   stage_only true

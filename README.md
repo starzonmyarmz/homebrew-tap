@@ -44,6 +44,7 @@ brew install --cask starzonmyarmz/tap/hatchet     # hardcore fuzz
 brew install --cask starzonmyarmz/tap/patina      # polysynth
 brew install --cask starzonmyarmz/tap/shrieker    # guitar feedback
 brew install --cask starzonmyarmz/tap/sputnik     # synth fuzz
+brew install --cask starzonmyarmz/tap/ventricle   # metal vocal screams
 ```
 
 To install them all, trust the tap, then install `audio-plugins`.
